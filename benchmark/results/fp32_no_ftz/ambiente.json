@@ -1,0 +1,58 @@
+{
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_logiche_visibili": 12,
+  "cpu_threads_multi": 6,
+  "interop_threads": 1,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "gpu_vram_bytes": 42405855232,
+  "pytorch": "2.14.1+cu130",
+  "cuda_runtime": "13.0",
+  "precision": "FP32, no TF32, no AMP",
+  "seed": 7,
+  "gpu_mode_requested": "fp32",
+  "gpu_tf32_enabled": false,
+  "gpu_compute_capability": [
+    8,
+    0
+  ],
+  "warmup": 10,
+  "steps": 30,
+  "repeats": 5,
+  "optimizer": "Adam, lr=0.001, foreach=False",
+  "configs": [
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      128
+    ],
+    [
+      64,
+      128
+    ],
+    [
+      256,
+      512
+    ],
+    [
+      512,
+      512
+    ],
+    [
+      512,
+      1024
+    ],
+    [
+      1024,
+      1024
+    ],
+    [
+      1024,
+      2048
+    ]
+  ],
+  "trasferimenti_iniziali_inclusi": false,
+  "metrica": "mediana dei tempi medi per step, in ms"
+}
